@@ -4,7 +4,7 @@
  * [Trading](#trading-t)
  * [Job board](#job-board-j)
  * [Bank](#bank-b)
- * [Spaceport](#space-port-p)
+ * [Spaceport](#spaceport-p)
  * [Shipyard](#shipyard-s)
  * [Outfitter](#outfitter-o)
  * [Hire crew](#hire-crew-h)
