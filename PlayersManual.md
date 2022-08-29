@@ -1,10 +1,29 @@
 # Table of Contents
 * [Starting a new game](#starting-a-new-game)
-* [Things to do while landed on a planet](#planets)
+* [Planets](#planets)
+ * [Trading](#trading-t)
+ * [Job board](#job-board-j)
+ * [Bank](#bank-b)
+ * [Spaceport](#space-port-p)
+ * [Shipyard](#shipyard-s)
+ * [Outfitter](#outfitter-o)
+ * [Hire crew](#hire-crew-h)
+ * [Depart](#depart-d)
 * [Flying your ship](#flying-your-ship)
 * [Traveling to other star systems](#interstellar-travel)
+* [Mining asteroids](#mining-asteroids)
 * [Upgrading your ship](#outfitting-your-ship)
+ * [Power sources](#power-sources)
+ * [Engines](#engines)
+ * [Hull and shields](#hull-and-shields)
+ * [Weapons](#weapons)
+ * [Fighters and drones](#fighters-and-drones)
+ * [Heat](#heat)
 * [Combat](#combat)
+ * [Secondary weapons](#secondary-weapons)
+ * [Boarding ships](#boarding-plundering-and-capturing-ships)
+ * [Strategy](#strategy)
+ * [Fleet Orders](#fleet-orders)
 * [Key bindings and shortcuts](#key-bindings-and-shortcuts)
 
 ![](https://raw.githubusercontent.com/endless-sky/endless-sky/master/images/land/city7.jpg)
@@ -37,9 +56,9 @@ You can pause the game and bring up the main menu at any time by pressing the ma
 
 # Planets
 
-Human beings have been living in space for more than a millennium, and there are always a hardy few who can manage to fall asleep on a space station, pretending that the plink of micro-asteroids against the hull beside them is just the sound of rain on a tin roof, and that the distant hum is something other than the sound of the only machine that keeps them breathing. But most people prefer even the most inhospitable planet to life on a station, so after the new wave of colonization in the last two centuries, nearly every planet in human space that has breathable atmosphere is home to at least one settlement.
+Human beings have been living in space for more than a millennium, and there are always a hardy few who can manage to fall asleep on a space station, pretending that the plink of micro-asteroids against the hull beside them is just the sound of rain on a tin roof, and that the distant hum is something other than the sound of the only machine that keeps them breathing. But most people prefer even the most inhospitable planet to life on a station, so after the new wave of colonization in the last two centuries, nearly every planet in human space that has a breathable atmosphere is home to at least one settlement.
 
-Every time you land on an inhabited world, your ship is automatically refueled and repaired. When you first land, a description of the planet is shown. (If you switch to a different view like the bank or the trading panel, you can return to the planet description by clicking on the landscape image.) You then have several options of what to do next. Each of the options also has a keyboard shortcut, as listed below.
+Every time you land on an inhabited world, your ship is automatically refueled and repaired. When you first land, a description of the planet is shown. If you switch to a different view like the bank or the trading panel, you can return to the planet description by clicking on the landscape image. You then have several options of what to do next. Each of the options also has a keyboard shortcut, as listed below.
 
 ## Trading (T)
 
@@ -55,7 +74,7 @@ To buy more than one ton of a given trade good at a time, you can hold down the 
 
 ## Job Board (J)
 
-A few particularly wealthy people can afford to travel the galaxy on luxury cruisers or even in their own private transports, but most ordinary civilians rely on friendly merchant captains with a bunk to spare to take them where they need to go. In addition, companies and other organizations on distant worlds sometimes need a particular sort of cargo delivered. Simple jobs like these are collected and posted on the &ldquo;job board&rdquo; for anyone who wants to take them on. These jobs pay better than even the most lucrative trade route, especially if you can line up several simultaneous jobs along the same route of travel.
+A few particularly wealthy people can afford to travel the galaxy on luxury cruisers or even in their own private transports, but most ordinary civilians rely on friendly merchant captains with a bunk to spare to take them where they need to go. In addition, companies and other organizations on distant worlds sometimes need a particular sort of cargo delivered. Simple jobs like these are collected and posted on the &ldquo;job board&rdquo; for anyone who wants to take them on. These jobs often pay better than even the most lucrative trade route, especially if you can line up several simultaneous jobs along the same route of travel.
 
 When you click on a mission in the job board, its destination will be displayed on the map, even if it is not a system you have already explored. If you already know a route to that system, the route will be displayed; otherwise, you will need to explore the hyperspace paths in that direction until you find a route to your destination. (Or, buying local maps from the Outfitter can help you to avoid getting lost!) Systems that are the destination of any of the jobs being offered are marked with a yellow pointer, which will be dimmed out if the job requires more cargo or passenger space than you have free. Once you accept a job, it is added to your &ldquo;current missions&rdquo; list, and the marker turns blue; these markers are visible in your map whenever you bring it up.
 
@@ -63,11 +82,11 @@ When you click on a mission in the job board, its destination will be displayed 
 
 The work of a banker is hard: spending your days writing loans to enthusiastic young pilots, knowing full well that many of them will be unable to make their mortgage payments. And worse still, some of them, along with their shiny new starships that were bought with your money, will wander into a fringe system and get turned into a rapidly expanding cloud of debris at the hands of some pirate. And then good luck getting your money back. So, bankers can&rsquo;t help but spend long, sleepless nights worrying about the fate of those young, optimistic pilots... and more importantly, the fate of the capital investments that those pilots represent. It&rsquo;s a big risk for the banks to take. Whether that justifies the exorbitant interest rates that the bankers charge is, of course, an entirely different question.
 
-You start the game with a significant mortgage to pay off. Every day (that is, every time you make a hyperspace jump or depart from a planet) if you have enough money to make your mortgage payment, the money is automatically deducted from your account and your credit rating increases. If you miss a payment, the daily interest is added to your loan and your credit score drops by five points. If you have extra money, it may make sense to pay down some of your loan immediately, to reduce the total amount of interest you pay, but don&rsquo;t forget to leave some money in reserve.
+You start the game with a significant mortgage to pay off. Every day (that is, every time you make a hyperspace jump or depart from a planet) if you have enough money to make your mortgage payment, the money is automatically deducted from your account and your credit score increases by one point, up to a maximum of 800 points. If you miss a payment, the daily interest is added to your loan and your credit score drops by five points, down to a minimum of 200 points. If you have extra money, it may make sense to pay down some of your loan immediately, to reduce the total amount of interest you pay, but don&rsquo;t forget to leave some money in reserve.
 
 If you apply for a new loan, your credit score determines the interest rate you will be offered, and your income history for the last hundred days determines the amount you can qualify for.
 
-## Space Port (P)
+## Spaceport (P)
 
 The job board works fine for offering run of the mill missions, but people who need more important or sensitive work done will generally want to speak to a captain face to face before offering the job. So, it never hurts to wander around the spaceport and see if you encounter anyone who can offer you a mission. If nothing else, exploring the spaceport will at least give you a sense of what the local culture is like. Spaceports span the gamut from towering buildings with hangars for incoming ships, to fields of packed dirt with only a few huts or a small village nearby.
 
@@ -117,9 +136,9 @@ Many first-time pilots describe it in terms usually reserved for religious exper
 
 When you leave the planet, you will find yourself surrounded by asteroids, planets, and maybe some other ships as well. Don&rsquo;t panic: your ship cannot collide with any of these objects, and instead it will pass safely above or below them. Asteroids do have an effect in combat, however: projectiles that collide with them are destroyed. A skilled pilot can often maneuver incoming missiles into crashing into asteroids, or can simply hide behind a large asteroid and use it as a shield. (Merchant crews operating near the fringes of human space call asteroids &ldquo;the poor man&rsquo;s anti-missile system,&rdquo; and feel much safer in systems where there are plenty of asteroids to provide cover.)
 
-In space there is no atmosphere, no friction to slow you down. Once your ship is moving, it keeps moving until you apply thrust in a different direction. Every ship for sale on human worlds has two engine systems: steering, to change what direction the ship is facing, and thrusters, to accelerate in a new direction. That means that to slow down, you must turn in the opposite direction that your ship is headed in, and then activate thrusters.
+In space there is no atmosphere, no friction to slow you down. Once your ship is moving, it keeps moving until you apply thrust in a different direction. Every ship for sale on human worlds has two engine systems: steering, to change what direction the ship is facing, and thrusters, to accelerate in a new direction. That means that to slow down, you must turn in the opposite direction that your ship is headed in, and then activate thrusters. If you are fortunate enough to have a ship equipped with reverse thrusters, then it is not necessary to turn your ship around to slow down. In that case, just press the reverse key (&lsquo;Down&rsquo; by default) and your ship will accelerate opposite the direction it is facing. To face the opposite direction, hold down the reverse key until your ship stops turning.  There is also a command to stop your ship completely (&lsquo;Shift'+&lsquo;Down&rsquo; by default), which will intelligently turn your ship and apply thrust to bring your ship to rest.
 
-Fortunately, modern starships come with navigational computers that simplify the work of flying them. To land on the nearest habitable planet, just press the landing key (&lsquo;L&rsquo; by default), and your ship will approach the planet and slow down enough to land on it. (In a ship with multiple planets you can land on, press the landing key repeatedly to toggle between them.) If you press any other movement keys, the autopilot immediately disengages. Your ship&rsquo;s autopilot can also help with hyperspace travel and with boarding other ships, as described later.
+In the early days of the spacefaring age, landing had to be performed manually, and it was one of the most dangerous parts of the job. Fortunately, modern starships come with navigational computers that simplify the process. To land on the nearest habitable planet, just press the landing key (&lsquo;L&rsquo; by default), and your ship will approach the planet and slow down enough to land on it. (In a ship with multiple planets you can land on, press the landing key repeatedly to toggle between them.) If you press any other movement keys, the autopilot immediately disengages. Your ship&rsquo;s autopilot can also help with hyperspace travel and with boarding other ships, as described later.
 
 The radar display shows all objects in the current star system. Planets, space stations, and stars are hollow circles; ships are filled circles. The size of the circle reflects the size of the object. Missiles show up as small white dots; smaller projectiles and energy beams are not displayed. Aside from missiles, each object is colored according to its attitude toward you:
 
@@ -143,7 +162,7 @@ Apart from all this speculation, it is a known fact that technology exists for t
 
 To set a hyperspace target, press the map key (&lsquo;M&rsquo; by default) to call up the map, and click on your destination. If it is connected to the current system by known hyperspace links, the shortest known path to that system will be displayed. Otherwise, you will need to explore in that direction by traveling along known links until you find your way to your destination.
 
-Your ship&rsquo;s sensors use parallax measurements to find the locations of all star systems within a hundred light years of the current system, whether or not they are linked to the present system. Therefore, some stars may appear on the map even if you have not yet found a link to them. The range of these sensors is shown as a dark grey circle on the map.
+Your ship&rsquo;s sensors use parallax measurements to find the locations of all star systems within a hundred light years of the current system, and also whether or not they are known to be  linked to the present system. Therefore, some stars may appear on the map even if you have not yet found a link to them. The range of these sensors is shown as a dark grey circle on the map.
 
 Once you have set a hyperspace route, press the hyperspace key (&lsquo;J&rsquo; by default) to begin travel. Your hyperdrive cannot engage unless your ship is nearly at a standstill, so the autopilot will first bring you to a stop, then activate the hyperdrive. As with the landing autopilot, you can stop the hyperspace jump by pressing any other movement key, up until the point when the hyperdrive activates. But once it activates, you cannot disengage it until the jump to the next system is completed.
 
@@ -163,7 +182,7 @@ If you&rsquo;re flying a Sparrow or other small ship, it may take a while for yo
 
 All ships need, at a bare minimum, a steering system and thruster, and a power source to drive them. To travel between star systems, a ship also needs a hyperdrive. Each ship chassis also comes with some things built in. For example, all ships have a hull, and except for unmanned drones the hull will include an integrated energy shield matrix that provides defense in combat and also protects the crew from chronic exposure to cosmic radiation. Most ships also have hardpoints designed for mounting forward-facing guns or omnidirectional gun turrets, and a few ships have bays for fighters and drones.
 
-Each ship has a limited amount of space for outfits. In addition, ships also have a limit on the total size of weapons installed, and of engines. Some ships have ample engine space, but very little space for weapons; in other ships, the reverse is true. This means that, for example, it is not possible to replace a Sparrow&rsquo;s two small beam lasers with two massive particle cannons, even if the engines are downgraded to something smaller in order to make room.
+Each ship has a limited amount of space for outfits. In addition, ships have limits on the total space occupied by installed weapons and engines. Some ships have ample engine space, but very little space for weapons; in other ships, the reverse is true. This means that, for example, it is not possible to replace a Sparrow&rsquo;s two small beam lasers with two massive particle cannons, even if the engines are downgraded to something smaller in order to make room.
 
 Ships and outfits depreciate (lose value) over time. Three years after you bought a ship, it will only sell for 25% of its original value. Plundered outfits and captured ships also only sell for 25% of their value.
 
@@ -183,7 +202,7 @@ If your ship is short on energy, engines take priority over weapons. If the engi
 
 Most human ships use either ion drives or plasma drives. Ion drives are more energy-efficient; plasma drives are more space-efficient. Plasma drives also produce more heat, so if you install them along with other outfits that generate heat, your ship may be in danger of overheating. Ion drives are the older and more mature technology, and are available throughout most of human space; plasma drives are produced by Delta V Corporation, in the galactic south, and may be hard to find in other parts of the galaxy. A few worlds in the Deep sell atomic engines, which are more powerful but also very expensive and energy-hungry.
 
-Each engine type is available in a variety of sizes, and there is nothing stopping you from installing, for example, two small sets of thrusters instead of one large one, or even an ion thruster and a plasma thruster side by side. However, a larger thruster will always be more efficient that two smaller ones that add up to the same size.
+Each engine type is available in a variety of sizes, and there is nothing stopping you from installing, for example, two small sets of thrusters instead of one large one, or even an ion thruster and a plasma thruster side by side. However, a larger thruster will always be more efficient than two smaller ones that add up to the same size.
 
 Because thrusters and steering systems are sold separately, you must also balance how important it is for you to be able to turn quickly, versus being able to move quickly. If your ship has mostly forward-facing guns, quick steering is essential in order to be able to track your targets. If it has mostly turrets, you might forgo the better steering capability in favor of a higher maximum speed. And of course, you may also decide to install smaller engines in order to use some of the engine space for holding a bigger generator or other bulky systems.
 
@@ -223,7 +242,7 @@ If your ship has any &ldquo;fighter bays&rdquo; or &ldquo;drone bays,&rdquo; you
 
 ## Heat
 
-Although the vacuum of space it terribly cold, it is also a very good insulator. With no air to carry heat away, your ship relies purely on radiating it out as infrared energy. If enough heat builds up and your ship&rsquo;s internal temperature exceeds the maximum level, it will temporarily shut down until it can cool off again. Since weapons generally produce more heat than anything else, a ship may seem to be maintaining a safe temperature until it is in the thick of combat, but can then suddenly overheat and be left as a defenseless target.
+Although the vacuum of space is terribly cold, it is also a very good insulator. With no air to carry heat away, your ship relies purely on radiating it out as infrared energy. If enough heat builds up and your ship&rsquo;s internal temperature exceeds the maximum level, it will temporarily shut down until it can cool off again. Since weapons generally produce more heat than anything else, a ship may seem to be maintaining a safe temperature until it is in the thick of combat, but can then suddenly overheat and be left as a defenseless target.
 
 It is highly recommended that when outfitting your ship, you pay attention to the &ldquo;heat generation&rdquo; numbers, including the combined value for when the engines and weapons are all firing. You may also find it useful to test drive your ship by taking it out into an unoccupied region of space in a safe star system and firing your weapons and thrusters simultaneously, to make sure that the heat and energy consumption are both acceptable.
 
@@ -237,7 +256,7 @@ Whether or not you are looking for a fight, sooner or later a fight will find yo
 
 If you're unable to run away, you can always hail the pirates and offer them a bribe. Or, you can jettison a few crates of cargo (in the ship info panel) and make your escape while the pirates are busy picking them up.
 
-If you decide to engage in combat, strategy can be as important as brute force. If attacked by multiple adversaries, try to split them up and deal with them one at a time; even if you are in a capital ship, you can be taken down by three or four interceptors operating in tandem. If your weapons have a longer reach then theirs, try to keep them just outside their maximum weapon range. Focus your fire on one ship at a time rather than continuously choosing new targets. Use asteroids for cover. If you are in a light, fast ship, change direction frequently to dodge the shots from their blasters or cannons. Do your best to dodge missiles until your adversaries run out of ammunition. And even though missiles cost money, if you&rsquo;re facing a stronger ship don&rsquo;t hesitate to bombard them from a distance before closing in for the kill.
+If you decide to engage in combat, strategy can be as important as brute force. If attacked by multiple adversaries, try to split them up and deal with them one at a time; even if you are in a capital ship, you can be taken down by three or four interceptors operating in tandem. If your weapons have a longer reach than theirs, try to keep them just outside their maximum weapon range. Focus your fire on one ship at a time rather than continuously choosing new targets. Use asteroids for cover. If you are in a light, fast ship, change direction frequently to dodge the shots from their blasters or cannons. Do your best to dodge missiles until your adversaries run out of ammunition. And even though missiles cost money, if you&rsquo;re facing a stronger ship don&rsquo;t hesitate to bombard them from a distance before closing in for the kill.
 
 ![](https://raw.githubusercontent.com/endless-sky/endless-sky/master/images/outfit/sidewinder.png)
 
@@ -283,6 +302,17 @@ If you are heavily damaged in a fleet vs. fleet battle, you can use your allies 
 
 If your fleet is jumping into a system where you expect a fight, hold down the jump key until all your ships are ready to jump, then release it to jump together. Otherwise, your ship will be the first to enter the system and all the enemies will concentrate their fire on you.
 
+## Fleet Orders
+There are a number of helpful orders that you can give to your fleet as part of your combat strategy. Any captain who wishes to utilize a fleet to its full potential should become familiar with these fleet management techniques.
+
+First, you can direct your fleet to focus fire on a specific target (&lsquo;F&rsquo; by default). This may come in handy if you encounter a particularly dangerous ship that should be taken out as quickly as possible, or also to attack a specific ship that you need to defeat for a mission. 
+
+It is often advantageous to keep your fleet together, so you may instruct your fleet to gather around your ship (&lsquo;G&rsquo; by default). One use of this order is to regroup when an enemy fleet has divided up your fleet and put your ships in danger.
+
+Finally, you can instruct your fleet to hold position (&lsquo;H&rsquo; by default). A ship that is holding position will not follow if you jump out of the system. 
+
+To cancel any of these orders, simply press the same key again or give a new order in its place.
+
 # Key bindings and shortcuts
 
 Key bindings can be viewed and changed by clicking on the &ldquo;Preferences...&rdquo; button in the main menu. In addition, nearly every clickable button in the game has a shortcut key. To view the shortcuts, hold down the Option or Alt key, and underlines will be drawn under the shortcut letter (if any) for each button.
@@ -324,7 +354,7 @@ Fleet: Gather around me | G
 Fleet: Hold position | H
 Fleet: Toggle ammo usage | U
 
-## Keyboard shortcuts
+## Other shortcuts
 
 In addition to the button shortcuts, the following commands are supported:
 
@@ -361,5 +391,7 @@ Compare (two ships or outfits) | Shift + Click
 When viewing a list of items, you can move the selection up and down with the arrow keys.
 
 You can press Escape or Control + W to close most dialogs and panels.
+
+On some panels, it is possible to press the Home and End keys to go to the beginning and end of the panel, respectively.
 
 When being offered a special mission, pressing the map key brings up the map with the mission's destination indicated with a large white pointer.
